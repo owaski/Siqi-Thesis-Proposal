@@ -1,0 +1,22 @@
+\chapter{Introduction}
+
+Language barriers remain a fundamental obstacle to effective communication across cultures, institutions, and communities~\citep{house2015translation}. Automatic translation tools such as ChatGPT~\citep{openai2024gpt4ocard} and Google Translate\footnote{\url{https://translate.google.com/}} allow users to perform offline translation: a speaker produces an utterance in source language, after which the system translates it into target language. While this approach has become widely accessible~\citep{people2026googletranslatebaby,businessinsider2026spaintranslate}, it introduces a fundamental delay as translation can only be generated after the utterance is completed.
+
+\textcolor{red}{where to add named entities}
+
+In scenarios where immediacy is important, such as conversations or conferences at the United Nations, communication instead relies on simultaneous interpretation, where professional interpreters begin translating while the speaker is still speaking~\citep{christoffels2005simultaneous}. This enables near real-time cross-lingual communication. However, simultaneous interpretation requires highly trained professionals, making it expensive and difficult to be accessible to the broader public. Moreover, the speech to be translated may last for hours, placing substantial cognitive pressure even on professional interpreters~\citep{moser1998prolonged,workingmemory}.
+
+Research in Simultaneous Speech Translation (SST) aims to address this task with automatic systems~\citep{fugen2007simultaneous}. Ideally, an efficient and reliable system should produce accurate translations of partial source speech, which could be arbitrarily long, while maintaining low latency, ensuring that the translated output does not significantly lag behind the source speech.
+
+A major body of SST research focuses on a narrower setting where long speech is pre-segmented into utterances and translation is performed on short utterances~\citep{10.1162/tacl_a_00740}. Prior to the emergence of large language models (LLMs), various methods were proposed to achieve a better trade-off between translation quality and non-computation-aware latency, as model sizes were relatively small and computational overhead was often negligible~\citep{oda-etal-2014-optimizing,ma-etal-2019-stacl,ren-etal-2020-simulspeech,ma-etal-2020-simulmt,zeng-etal-2021-realtrans,liu-etal-2021-cross,dong-etal-2022-learning,papi23_interspeech,zhang-feng-2023-end,ma2023efficientmonotonicmultiheadattention,tang-etal-2023-hybrid}. More recent work shows that LLMs can substantially improve translation quality without sophisticated strategies, but at the cost of higher computational overhead~\citep{xu-etal-2024-cmus,ahmad-etal-2024-findings}.
+
+Despite the progress, assuming gold segmentation is unrealistic for real-world SST. Practical systems must instead process \emph{unsegmented} speech streams, effectively leveraging long historical context and previous translation outputs while balancing translation quality and computation-aware latency. Throughout this proposal, we aim to develop methods for efficient and reliable SST with LLMs. 
+
+% We could decompose latency into two components: \emph{theoretical latency} (also called non-computation-aware latency), which measures the delay of translation relative to the incoming speech assuming instantaneous computation, and \emph{computational overhead}, which reflects the system’s computation cost and depends on factors such as hardware and model size~\citep{ma-etal-2020-simuleval}. 
+
+
+\section{Thesis Overview}
+
+\section{Summary of Progress}
+
+\section{Timeline}

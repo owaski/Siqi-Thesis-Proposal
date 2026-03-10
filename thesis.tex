@@ -1,0 +1,103 @@
+\PassOptionsToPackage{svgnames,dvipsnames}{xcolor}
+
+\documentclass[12pt,openany]{cmuthesis}
+
+% Removed fncychap Lenny style (decorative box above chapter titles)
+% \usepackage[Lenny]{fncychap}
+% \ChNameVar{\Large}
+% \makeatletter
+% \renewcommand{\@chapapp}{}
+% \makeatother
+
+\input{packages}
+\input{macros}
+
+% \draftstamp{\today}{DRAFT}
+
+\begin{document}
+\frontmatter
+
+\pagestyle{empty}
+
+\title{{\bf Efficient and Reliable Simultaneous Speech Translation with Large Language Models}}
+\author{Siqi Ouyang}
+\date{April 2026}
+\Year{2026}
+\trnumber{}
+
+\committee{
+\begin{tabular}{rl}\\
+Lei Li, Chair & \textit{CMU} \\
+Shinji Watanabe & \textit{CMU} \\
+Alexander Waibel & \textit{CMU} \\
+Boris Ginsburg & \textit{NVIDIA} \\
+\end{tabular}
+}
+
+\support{}
+\disclaimer{}
+
+% \keywords{Multi-agent systems, AI safety, AI social intelligence, simulation, reinforcement learning}
+
+\maketitle
+
+% \begin{dedication}
+%   To all of the people that light up my life. {\ensuremath\heartsuit}
+% \end{dedication}
+
+\begin{abstract}
+
+\end{abstract}
+
+% \newgeometry{left=0.5in,right=0.5in,top=1in,bottom=1.4in}
+% \begin{acknowledgments}
+%   I would like to thank my advisor, Maarten Sap, for his guidance and support throughout my thesis research.
+% \end{acknowledgments}
+% \restoregeometry
+
+\pagestyle{plain}
+
+{
+  \hypersetup{linkcolor=black}
+  \tableofcontents
+}
+% Add space after Contents title
+\addtocontents{toc}{\vspace*{0.5cm}}
+
+\mainmatter
+
+% Chapter numbers without trailing period (avoids "1..1" in section numbering)
+\renewcommand{\thechapter}{\arabic{chapter}}
+
+\input{sections/intro}
+\input{sections/preliminary}
+\input{sections/infinisst}
+\input{sections/hpo}
+\input{sections/rasst}
+\input{sections/taf}
+\input{sections/proposed}
+\input{sections/conclusion}
+
+\backmatter
+
+\chapter*{Bibliography}
+\addcontentsline{toc}{chapter}{Bibliography}
+
+\vspace{5mm}
+This bibliography contains \total{citenum} references.
+\vspace{10mm}
+
+\printbibliography[heading=none]
+
+\appendix
+\input{sections/appendix}
+
+\printbibliography[heading=none]
+
+\end{document}
+
+%%% Local Variables:
+%%% coding: utf-8
+%%% mode: latex
+%%% TeX-engine: xetex
+%%% End:
